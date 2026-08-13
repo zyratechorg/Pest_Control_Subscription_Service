@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Subscription Plans & Pricing | PestGuard 360</title>
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <meta name="description" content="Choose between flexible one-time pest treatments or save 20% with annual subscription plans for home & office. Transparent pricing with free re-treatments.">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700;0,800;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/rtl.css">
+</head>
+
+<body>
+
+  <!-- Drawer Navigation (Mobile) -->
+  <div class="drawer-overlay"></div>
+  <nav class="nav-drawer">
+    <button class="drawer-close" aria-label="Close menu">&times;</button>
+    <div class="drawer-links">
+      <a href="index.html">Home</a>
+      <a href="home2.html">Home2</a>
+      <a href="services.html">Services</a>
+      <a href="pricing.html" class="active">Plans</a>
+      <a href="about.html">About</a>
+      <a href="blog.html">Pest Tips</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div class="drawer-actions">
+      <div class="drawer-toggles">
+        <button class="btn-icon rtl-toggle" aria-label="Toggle RTL" title="Toggle RTL"><i class="fa-solid fa-right-left"></i></button>
+        <button class="btn-icon theme-toggle" aria-label="Toggle dark mode" title="Toggle Theme"><i class="fa-solid fa-moon"></i></button>
+      </div>
+      <a href="login.html" class="btn btn-outline" style="padding: 10px 24px;">Sign In</a>
+      <a href="dashboard.html" class="btn btn-primary" style="padding: 10px 24px;"><i class="fa-solid fa-user-shield"></i> Portal</a>
+    </div>
+  </nav>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <img src="assets/images/logo.svg" alt="PestGuard 360 Logo">
+      </a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="home2.html">Home2</a>
+        <a href="services.html">Services</a>
+        <a href="pricing.html" class="active">Plans</a>
+        <a href="about.html">About</a>
+        <a href="blog.html">Pest Tips</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <button class="btn-icon rtl-toggle" aria-label="Toggle RTL" title="Toggle RTL"><i class="fa-solid fa-right-left"></i></button>
+        <button class="btn-icon theme-toggle" aria-label="Toggle dark mode" title="Toggle Theme"><i class="fa-solid fa-moon"></i></button>
+        <a href="login.html" class="btn btn-outline" style="padding: 8px 20px;">Sign In</a>
+        <a href="dashboard.html" class="btn btn-primary" style="padding: 8px 20px;"><i class="fa-solid fa-user-shield"></i> Portal</a>
+      </div>
+      <button class="hamburger" aria-label="Open menu"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </nav>
+
+  <!-- Header Banner -->
+  <section class="section-padding bg-surface" style="padding-top: 140px; padding-bottom: 60px; border-bottom: 1px solid var(--border-color);">
+    <div class="container text-center fade-in-up">
+      <span class="badge badge-primary mb-2"><i class="fa-solid fa-tags"></i> Transparent Subscriptions</span>
+      <h1>Simple & Affordable Pest Protection</h1>
+      <p style="max-width: 650px; margin: 0 auto;">Select a plan tailored to your property. Subscriptions include 100% free emergency re-treatments, automated portal scheduling, and eco-friendly products.</p>
+      
+      <!-- Billing Frequency Toggle -->
+      <div class="plan-toggle-container mt-6">
+        <button class="plan-toggle-btn billing-toggle-btn active" data-period="annual">Annual Subscription (Save 20%)</button>
+        <button class="plan-toggle-btn billing-toggle-btn" data-period="monthly">Monthly Billing</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Pricing Cards Section -->
+  <section class="section-padding">
+    <div class="container">
+      <div class="grid-3">
+        <!-- Card 1: One-time -->
+        <div class="card pricing-card fade-in-up">
+          <div>
+            <span class="badge badge-primary mb-2">One-Time Visit</span>
+            <h3>Single Extermination</h3>
+            <p>For immediate single pest outbreak elimination.</p>
+            <div class="mb-4">
+              <span class="price-amount">$149</span>
+              <span class="price-period">/ single treatment</span>
+            </div>
+            <ul class="plan-features">
+              <li><i class="fa-solid fa-check"></i> Targeted Pest Knockdown</li>
+              <li><i class="fa-solid fa-check"></i> Indoor & Outdoor Barrier Spray</li>
+              <li><i class="fa-solid fa-check"></i> 30-Day Service Warranty</li>
+              <li style="opacity: 0.4; text-decoration: line-through;"><i class="fa-solid fa-xmark text-muted"></i> No Free Re-treatments After 30 Days</li>
+              <li style="opacity: 0.4; text-decoration: line-through;"><i class="fa-solid fa-xmark text-muted"></i> No Customer Portal Access</li>
+            </ul>
+          </div>
+          <a href="contact.html" class="btn btn-outline" style="width: 100%;">Book One-Time Treatment</a>
+        </div>
+
+        <!-- Card 2: Home Quarterly Shield (Popular) -->
+        <div class="card pricing-card popular fade-in-up" style="transition-delay: 100ms;">
+          <span class="popular-badge">Best Value Home</span>
+          <div>
+            <span class="badge badge-primary mb-2">Residential Subscription</span>
+            <h3>Quarterly Home Shield</h3>
+            <p>Year-round total home perimeter safeguard.</p>
+            <div class="mb-4">
+              <span class="price-amount text-primary">$<span class="price-value" data-monthly="49" data-annual="39">39</span></span>
+              <span class="price-period">/month (billed annually)</span>
+            </div>
+            <ul class="plan-features">
+              <li><i class="fa-solid fa-check"></i> 4 Scheduled Visits / Year</li>
+              <li><i class="fa-solid fa-check"></i> 100% Free Unlimited Re-treatments</li>
+              <li><i class="fa-solid fa-check"></i> Complete Customer Portal Access</li>
+              <li><i class="fa-solid fa-check"></i> Ants, Spiders, Roaches & Rodents</li>
+              <li><i class="fa-solid fa-check"></i> EPA Approved Pet & Child Safe Products</li>
+            </ul>
+          </div>
+          <a href="register.html" class="btn btn-primary" style="width: 100%;">Start Home Subscription</a>
+        </div>
+
+        <!-- Card 3: Commercial Office Protection -->
+        <div class="card pricing-card fade-in-up" style="transition-delay: 200ms;">
+          <div>
+            <span class="badge badge-primary mb-2">Commercial Subscription</span>
+            <h3>Commercial Office Pro</h3>
+            <p>For office spaces, retail & business facilities.</p>
+            <div class="mb-4">
+              <span class="price-amount">$<span class="price-value" data-monthly="109" data-annual="89">89</span></span>
+              <span class="price-period">/month (billed annually)</span>
+            </div>
+            <ul class="plan-features">
+              <li><i class="fa-solid fa-check"></i> Monthly Certified Sanitation Audit</li>
+              <li><i class="fa-solid fa-check"></i> Health & EPA Audit Certificate Logs</li>
+              <li><i class="fa-solid fa-check"></i> Rodent Exclusion & Fly Baiting</li>
+              <li><i class="fa-solid fa-check"></i> Discreet After-Hours Servicing</li>
+              <li><i class="fa-solid fa-check"></i> Multi-User Corporate Portal Account</li>
+            </ul>
+          </div>
+          <a href="contact.html" class="btn btn-outline" style="width: 100%;">Subscribe Office Building</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Detailed Feature Comparison Table -->
+  <section class="section-padding bg-surface">
+    <div class="container">
+      <div class="text-center fade-in-up mb-8">
+        <span class="badge badge-primary mb-2">Feature Matrix</span>
+        <h2>Compare Plan Benefits Side by Side</h2>
+      </div>
+
+      <div class="card fade-in-up" style="padding: 24px;">
+        <div class="table-responsive">
+          <table class="table">
+            <thead>
+              <tr>
+                <th>Feature / Plan</th>
+                <th class="text-center">One-Time Treatment</th>
+                <th class="text-center" style="color: var(--primary);">Quarterly Home Shield</th>
+                <th class="text-center">Commercial Office Pro</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Service Visits per Year</strong></td>
+                <td class="text-center">1 Visit</td>
+                <td class="text-center">4 Quarterly Visits</td>
+                <td class="text-center">12 Monthly Visits</td>
+              </tr>
+              <tr>
+                <td><strong>Free Unlimited Re-treatments</strong></td>
+                <td class="text-center"><i class="fa-solid fa-xmark text-muted"></i> (30 Days Only)</td>
+                <td class="text-center"><i class="fa-solid fa-check text-primary"></i> 100% Free</td>
+                <td class="text-center"><i class="fa-solid fa-check text-primary"></i> 100% Free</td>
+              </tr>
+              <tr>
+                <td><strong>Customer Portal Appointment Scheduling</strong></td>
+                <td class="text-center"><i class="fa-solid fa-xmark text-muted"></i></td>
+                <td class="text-center"><i class="fa-solid fa-check text-primary"></i> Included</td>
+                <td class="text-center"><i class="fa-solid fa-check text-primary"></i> Multi-User Corporate</td>
+              </tr>
+              <tr>
+                <td><strong>Digital Treatment Logs & EPA Certificates</strong></td>
+                <td class="text-center"><i class="fa-solid fa-xmark text-muted"></i></td>
+                <td class="text-center"><i class="fa-solid fa-check text-primary"></i> Included</td>
+                <td class="text-center"><i class="fa-solid fa-check text-primary"></i> Audit Ready PDF</td>
+              </tr>
+              <tr>
+                <td><strong>Child & Pet Friendly Botanical Sprays</strong></td>
+                <td class="text-center"><i class="fa-solid fa-check text-primary"></i></td>
+                <td class="text-center"><i class="fa-solid fa-check text-primary"></i></td>
+                <td class="text-center"><i class="fa-solid fa-check text-primary"></i> Odorless Formula</td>
+              </tr>
+              <tr>
+                <td><strong>Dedicated Senior Technician</strong></td>
+                <td class="text-center"><i class="fa-solid fa-xmark text-muted"></i></td>
+                <td class="text-center"><i class="fa-solid fa-check text-primary"></i> Preferred Tech Choice</td>
+                <td class="text-center"><i class="fa-solid fa-check text-primary"></i> Assigned Entomologist</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Standardized Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 40px;">
+        <div>
+          <img src="assets/images/logo.svg" alt="PestGuard 360" style="height: 38px; margin-bottom: 16px;">
+          <p style="font-size: 0.9rem;">PestGuard 360 provides premier one-time and annual subscription pest control services for residential homes and commercial office facilities nationwide.</p>
+          <div style="display: flex; gap: 12px; margin-top: 16px;">
+            <a href="#" class="btn-icon"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" class="btn-icon"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#" class="btn-icon"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" class="btn-icon"><i class="fa-brands fa-instagram"></i></a>
+          </div>
+        </div>
+
+        <div>
+          <h4>Quick Navigation</h4>
+          <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="home2.html">Home2</a>
+            <a href="services.html">Pest Services</a>
+            <a href="pricing.html">Subscription Plans</a>
+            <a href="dashboard.html">Customer Portal</a>
+          </div>
+        </div>
+
+        <div>
+          <h4>Subscribers</h4>
+          <div class="footer-links">
+            <a href="login.html">Sign In to Account</a>
+            <a href="dashboard.html">Schedule Service</a>
+            <a href="dashboard.html">View Treatment Log</a>
+            <a href="register.html">New Subscription</a>
+          </div>
+        </div>
+
+        <div>
+          <h4>24/7 Support Hotline</h4>
+          <p style="font-size: 0.9rem;"><i class="fa-solid fa-phone text-primary"></i> 1-800-PEST-360</p>
+          <p style="font-size: 0.9rem;"><i class="fa-solid fa-envelope text-primary"></i> support@pestguard360.com</p>
+          <p style="font-size: 0.9rem;"><i class="fa-solid fa-location-dot text-primary"></i> 500 Eco Tech Parkway, Suite 400</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>&copy; 2026 PestGuard 360 Subscription Service. All rights reserved.</div>
+        <div style="display: flex; gap: 16px;">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">EPA Compliance Notice</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+
+</html>
