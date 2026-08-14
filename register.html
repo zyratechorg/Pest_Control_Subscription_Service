@@ -74,19 +74,41 @@
 
         <div class="form-group">
           <label class="form-label">Create Portal Password</label>
-          <input type="password" class="form-control" placeholder="At least 8 characters" required>
+          <div style="position: relative;">
+            <input type="password" class="form-control password-input" placeholder="At least 8 characters" required>
+            <button type="button" class="password-toggle" style="position: absolute; right: 16px; top: 50%; transform: translateY(-50%); background: none; border: none; color: var(--text-muted); cursor: pointer;"><i class="fa-solid fa-eye"></i></button>
+          </div>
+        </div>
+
+        <div style="display: flex; gap: 8px; align-items: flex-start; margin-bottom: 24px;">
+          <input type="checkbox" id="terms" required style="margin-top: 4px; accent-color: var(--primary);">
+          <label for="terms" style="font-size: 0.85rem; margin-bottom: 0; color: var(--text-color);">I agree to the <a href="#" class="terms-link">Terms and Conditions</a></label>
         </div>
 
         <button type="submit" class="btn btn-primary" style="width: 100%; padding: 14px; font-size: 1rem;"><i class="fa-solid fa-shield-heart"></i> Complete Subscription & Launch Portal</button>
+        
+        <div class="social-login" style="margin-top: 24px; text-align: center;">
+          <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 16px; position: relative;">
+            <span style="background: var(--card-bg); padding: 0 10px; position: relative; z-index: 1;">Or sign up with</span>
+            <span style="position: absolute; left: 0; top: 50%; width: 100%; height: 1px; background: var(--border-color); z-index: 0;"></span>
+          </p>
+          <div style="display: flex; gap: 12px; justify-content: center;">
+            <button type="button" class="btn btn-outline" style="flex: 1; padding: 10px;"><i class="fa-brands fa-google text-primary"></i> Google</button>
+            <button type="button" class="btn btn-outline" style="flex: 1; padding: 10px;"><i class="fa-brands fa-facebook-f text-primary"></i> Facebook</button>
+          </div>
+        </div>
       </form>
 
       <div style="margin-top: 24px; text-align: center; border-top: 1px solid var(--border-color); padding-top: 20px;">
-        <p style="font-size: 0.9rem; margin-bottom: 0;">Already a subscriber? <a href="login.html" style="color: var(--primary); font-weight: 700;">Sign In</a></p>
+        <p style="font-size: 0.9rem; margin-bottom: 0;">Already a subscriber? <a href="login.html" class="terms-link">Sign In</a></p>
       </div>
     </div>
   </div>
 
   <script src="assets/js/main.js"></script>
+
+  <!-- Scroll to Top -->
+  <a href="#" class="scroll-to-top" aria-label="Scroll to top"><i class="fa-solid fa-arrow-up"></i></a>
 </body>
 
 </html>

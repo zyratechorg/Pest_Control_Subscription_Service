@@ -24,9 +24,9 @@
     <div class="drawer-links">
       <a href="index.html" class="active">Home</a>
       <a href="home2.html">Home2</a>
+      <a href="about.html">About</a>
       <a href="services.html">Services</a>
       <a href="pricing.html">Plans</a>
-      <a href="about.html">About</a>
       <a href="blog.html">Pest Tips</a>
       <a href="contact.html">Contact</a>
     </div>
@@ -38,7 +38,8 @@
             class="fa-solid fa-moon"></i></button>
       </div>
       <a href="login.html" class="btn btn-outline" style="padding: 10px 24px;">Sign In</a>
-      <a href="register.html" class="btn btn-primary" style="padding: 10px 24px;">Get Protection</a>
+      <a href="dashboard.html" class="btn btn-primary" style="padding: 10px 24px;"><i
+          class="fa-solid fa-user-shield"></i> Portal</a>
     </div>
   </nav>
 
@@ -51,10 +52,9 @@
       <div class="nav-links">
         <a href="index.html" class="active">Home</a>
         <a href="home2.html">Home2</a>
+        <a href="about.html">About</a>
         <a href="services.html">Services</a>
         <a href="pricing.html">Plans</a>
-
-        <a href="about.html">About</a>
         <a href="blog.html">Pest Tips</a>
         <a href="contact.html">Contact</a>
       </div>
@@ -84,7 +84,7 @@
           <p>Choose between flex one-time extermination treatments or hassle-free annual subscriptions for homes and
             offices. Manage your recurring service appointments and treatment history anytime in your customer
             dashboard.</p>
-          <div style="display: flex; gap: 14px; flex-wrap: wrap;">
+          <div class="hero-action-buttons">
             <a href="pricing.html" class="btn btn-primary"><i class="fa-solid fa-shield-heart"></i> View Subscription
               Plans</a>
             <a href="dashboard.html" class="btn btn-outline" style="border-color: #FFFFFF; color: #FFFFFF;"><i
@@ -120,9 +120,9 @@
 
       <div class="grid-2">
         <!-- Home Plan Card -->
-        <div class="card fade-in-up" style="padding: 0; overflow: hidden;">
+        <div class="card fade-in-up" style="padding: 0; overflow: hidden; display: flex; flex-direction: column;">
           <img src="assets/images/aqa.jpg" alt="Home Residential Pest Protection" class="card-img">
-          <div style="padding: 28px;">
+          <div style="padding: 28px; display: flex; flex-direction: column; flex: 1;">
             <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px;">
               <span class="badge badge-primary"><i class="fa-solid fa-house"></i> Residential</span>
               <span style="font-weight: 700; color: var(--primary); font-size: 1.25rem;">From $39/mo</span>
@@ -138,15 +138,15 @@
               <li style="margin-bottom: 8px;"><i class="fa-solid fa-check text-primary"></i> Digital Treatment Log &
                 Inspection History</li>
             </ul>
-            <a href="pricing.html" class="btn btn-primary" style="width: 100%;">Explore Residential Plans</a>
+            <a href="pricing.html" class="btn btn-primary" style="width: 100%; margin-top: auto;">Explore Residential Plans</a>
           </div>
         </div>
 
         <!-- Office Plan Card -->
-        <div class="card fade-in-up" style="padding: 0; overflow: hidden; transition-delay: 150ms;">
+        <div class="card fade-in-up" style="padding: 0; overflow: hidden; display: flex; flex-direction: column; transition-delay: 150ms;">
           <img src="assets/images/Office & Customer Support.jpg" alt="Commercial Office Pest Control Subscription"
-            class="card-img">
-          <div style="padding: 28px;">
+            class="card-img" style="object-position: center;">
+          <div style="padding: 28px; display: flex; flex-direction: column; flex: 1;">
             <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px;">
               <span class="badge badge-primary"><i class="fa-solid fa-building"></i> Commercial</span>
               <span style="font-weight: 700; color: var(--accent-blue); font-size: 1.25rem;">From $89/mo</span>
@@ -162,7 +162,7 @@
               <li style="margin-bottom: 8px;"><i class="fa-solid fa-check text-primary"></i> Dedicated Account Manager &
                 Technician</li>
             </ul>
-            <a href="home2.html" class="btn btn-outline" style="width: 100%;">Explore Commercial Plans</a>
+            <a href="home2.html" class="btn btn-outline" style="width: 100%; margin-top: auto;">Explore Commercial Plans</a>
           </div>
         </div>
       </div>
@@ -202,7 +202,7 @@
             </div>
           </div>
 
-          <div style="margin-top: 32px;">
+          <div class="portal-action-button" style="margin-top: 32px;">
             <a href="dashboard.html" class="btn btn-primary"><i class="fa-solid fa-right-to-bracket"></i> Launch
               Customer Dashboard Demo</a>
           </div>
@@ -426,7 +426,7 @@
       </div>
 
       <div class="grid-3">
-        <div class="card fade-in-up">
+        <div class="card review-card fade-in-up">
           <div style="display: flex; gap: 14px; align-items: center; margin-bottom: 16px;">
             <img src="assets/images/Testimonials.jpg" alt="Reviewer"
               style="width: 54px; height: 54px; border-radius: 50%; object-fit: cover;">
@@ -443,7 +443,7 @@
             simple, and we haven't seen a single pest in 2 years."</p>
         </div>
 
-        <div class="card fade-in-up" style="transition-delay: 100ms;">
+        <div class="card review-card fade-in-up" style="transition-delay: 100ms;">
           <div style="display: flex; gap: 14px; align-items: center; margin-bottom: 16px;">
             <img src="assets/images/Testimonialss.jpg" alt="Reviewer"
               style="width: 54px; height: 54px; border-radius: 50%; object-fit: cover;">
@@ -460,7 +460,7 @@
             audits. Extremely professional technicians!"</p>
         </div>
 
-        <div class="card fade-in-up" style="transition-delay: 200ms;">
+        <div class="card review-card fade-in-up" style="transition-delay: 200ms;">
           <div style="display: flex; gap: 14px; align-items: center; margin-bottom: 16px;">
             <img src="assets/images/Testimonialsdd.jpg" alt="Reviewer"
               style="width: 54px; height: 54px; border-radius: 50%; object-fit: cover;">
@@ -488,7 +488,7 @@
         <p style="max-width: 650px; margin: 0 auto;">From initial property audit to automated quarterly protection, see how we safeguard your property year-round.</p>
       </div>
 
-      <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px;">
+      <div class="grid-2">
         <div class="card fade-in-up" style="padding: 0; overflow: hidden;">
           <img src="assets/images/ILdxRNMw-n1jq-lzdhnY9Tlb4k6oyDrga5vO-OhWvoWl8yh2B6w2MYwjGkbaKlf-kIl3vdpflcmNkWoGzqwhsftG72ICGiB873Nujt-N-z5dbUoQ42WopO4djfv-q81dC30YfEHcmKWisOopO6xcs3kClsd8poYSjFMUzuFvimoJn6R2j.jpg" alt="Initial 360 Inspection" class="card-img">
           <div style="padding: 24px;">
@@ -639,6 +639,9 @@
   </footer>
 
   <script src="assets/js/main.js"></script>
+
+  <!-- Scroll to Top -->
+  <a href="#" class="scroll-to-top" aria-label="Scroll to top"><i class="fa-solid fa-arrow-up"></i></a>
 </body>
 
 </html>

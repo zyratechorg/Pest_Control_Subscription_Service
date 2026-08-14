@@ -124,7 +124,7 @@
           <div class="card">
             <h3 class="mb-4"><i class="fa-solid fa-clock-rotate-left text-primary"></i> Recent Treatment Activity</h3>
             <div style="display: flex; flex-direction: column; gap: 14px;">
-              <div style="display: flex; gap: 14px; align-items: center; padding-bottom: 12px; border-bottom: 1px solid var(--border-color);">
+              <div class="activity-row" style="display: flex; gap: 14px; align-items: center; padding-bottom: 12px; border-bottom: 1px solid var(--border-color);">
                 <div class="card-icon" style="width: 40px; height: 40px; font-size: 1rem; flex-shrink: 0;"><i class="fa-solid fa-check-double"></i></div>
                 <div style="flex: 1;">
                   <h4 style="margin-bottom: 2px; font-size: 0.95rem;">Q2 Home Perimeter Barrier Treatment</h4>
@@ -133,7 +133,7 @@
                 <button class="btn btn-sm btn-outline" onclick="downloadReport(104)">PDF Log</button>
               </div>
 
-              <div style="display: flex; gap: 14px; align-items: center; padding-bottom: 12px; border-bottom: 1px solid var(--border-color);">
+              <div class="activity-row" style="display: flex; gap: 14px; align-items: center; padding-bottom: 12px; border-bottom: 1px solid var(--border-color);">
                 <div class="card-icon" style="width: 40px; height: 40px; font-size: 1rem; flex-shrink: 0;"><i class="fa-solid fa-check-double"></i></div>
                 <div style="flex: 1;">
                   <h4 style="margin-bottom: 2px; font-size: 0.95rem;">Subterranean Termite Station Audit</h4>
@@ -389,6 +389,9 @@
 
   <script src="assets/js/main.js"></script>
   <script src="assets/js/dashboard.js"></script>
+
+  <!-- Scroll to Top -->
+  <a href="#" class="scroll-to-top" aria-label="Scroll to top"><i class="fa-solid fa-arrow-up"></i></a>
 </body>
 
 </html>

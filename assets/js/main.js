@@ -219,12 +219,12 @@ const initPlanSwitchers = () => {
         const periodLabel = price.nextElementSibling;
         
         if (period === 'annual') {
-          price.textContent = '$' + annual;
+          price.textContent = annual;
           if (periodLabel && periodLabel.classList.contains('price-period')) {
             periodLabel.textContent = '/month (billed annually)';
           }
         } else {
-          price.textContent = '$' + monthly;
+          price.textContent = monthly;
           if (periodLabel && periodLabel.classList.contains('price-period')) {
             periodLabel.textContent = '/month (billed monthly)';
           }
@@ -284,3 +284,20 @@ const initInspectionForms = () => {
     });
   });
 };
+
+/* 9. Password Visibility Toggles */
+document.querySelectorAll('.password-toggle').forEach(btn => {
+  btn.addEventListener('click', function() {
+    const input = this.previousElementSibling;
+    const icon = this.querySelector('i');
+    if (input.type === 'password') {
+      input.type = 'text';
+      icon.classList.remove('fa-eye');
+      icon.classList.add('fa-eye-slash');
+    } else {
+      input.type = 'password';
+      icon.classList.remove('fa-eye-slash');
+      icon.classList.add('fa-eye');
+    }
+  });
+});

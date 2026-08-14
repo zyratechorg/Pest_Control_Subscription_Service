@@ -9,13 +9,7 @@
 }
 
 /* 2. Navbar RTL */
-[dir="rtl"] .nav-links {
-  flex-direction: row-reverse;
-}
-
-[dir="rtl"] .nav-actions {
-  flex-direction: row-reverse;
-}
+/* Browser natively handles flex row direction in RTL */
 
 /* 3. Hero RTL */
 [dir="rtl"] .hero-content {
