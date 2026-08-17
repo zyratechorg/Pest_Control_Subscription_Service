@@ -210,6 +210,11 @@ p {
   box-shadow: 0 6px 20px rgba(16, 185, 129, 0.45);
 }
 
+.btn-primary:hover i,
+.btn-primary:hover i.text-primary {
+  color: #FFFFFF !important;
+}
+
 .btn-outline {
   background-color: transparent;
   border-color: var(--primary);
@@ -220,6 +225,12 @@ p {
   background-color: var(--primary);
   color: #FFFFFF !important;
   transform: translateY(-2px);
+}
+
+.btn-outline:hover i,
+.btn-outline:hover i.text-primary,
+.btn-outline:hover svg {
+  color: #FFFFFF !important;
 }
 
 .btn-secondary {
@@ -264,7 +275,22 @@ p {
 
 .btn-icon:hover {
   border-color: var(--primary);
-  color: var(--primary);
+  background-color: var(--primary);
+  color: #FFFFFF !important;
+  transform: translateY(-2px);
+}
+
+.btn-icon:hover i,
+.btn-icon:hover i.text-primary {
+  color: #FFFFFF !important;
+}
+
+.password-toggle {
+  transition: color 0.2s ease;
+}
+
+.password-toggle:hover i {
+  color: var(--primary) !important;
 }
 
 [data-theme="dark"] .btn-icon {
@@ -1117,7 +1143,20 @@ form .grid-2 .form-group {
   }
 
   .hero-action-buttons {
+    display: flex;
     justify-content: center;
+    width: 100%;
+    max-width: 480px;
+    margin: 0 auto;
+    gap: 14px;
+  }
+
+  .hero-action-buttons .btn {
+    flex: 1 1 200px;
+    min-width: 220px;
+    justify-content: center;
+    text-align: center;
+    box-sizing: border-box;
   }
   
   .portal-action-button {
@@ -1206,11 +1245,16 @@ form .grid-2 .form-group {
   .hero-action-buttons {
     flex-direction: column;
     width: 100%;
+    max-width: 380px;
+    margin: 0 auto;
   }
 
   .hero-action-buttons .btn {
     width: 100%;
+    min-width: 100%;
     justify-content: center;
+    text-align: center;
+    box-sizing: border-box;
   }
 
   .plan-toggle-container {
@@ -1222,6 +1266,71 @@ form .grid-2 .form-group {
   .plan-toggle-btn {
     width: 100%;
   }
+
+  /* Portal Mobile Overlap & Overflow Fixes */
+  .dashboard-content {
+    padding: 20px 14px 20px 14px !important;
+  }
+
+  .dashboard-section .card {
+    padding: 16px !important;
+    overflow: hidden;
+  }
+
+  .calendar-grid {
+    gap: 4px !important;
+  }
+
+  .calendar-day-header {
+    font-size: 0.75rem !important;
+    padding: 4px 0 !important;
+  }
+
+  .calendar-day {
+    padding: 8px 2px !important;
+    font-size: 0.8rem !important;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 6px !important;
+  }
+
+  .time-slots {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 8px !important;
+  }
+
+  .time-slot {
+    padding: 8px 4px !important;
+    font-size: 0.8rem !important;
+  }
+
+  .history-filter-container {
+    width: 100% !important;
+    flex-direction: column !important;
+  }
+
+  .history-filter-container input,
+  .history-filter-container select {
+    width: 100% !important;
+    min-width: 100% !important;
+  }
+
+  .table-responsive {
+    width: 100% !important;
+    overflow-x: auto !important;
+    -webkit-overflow-scrolling: touch;
+    display: block;
+  }
+
+  .scroll-to-top {
+    bottom: 20px !important;
+    right: 15px !important;
+    width: 38px !important;
+    height: 38px !important;
+    font-size: 0.85rem !important;
+  }
+}
 }
 
 /* RTL Support */
@@ -1295,4 +1404,158 @@ form .grid-2 .form-group {
 
 .terms-link:hover {
   text-decoration-color: var(--primary);
+}
+
+/* ==========================================================================
+   Pest Vector & Shield Defense Matrix Section Styling
+   ========================================================================== */
+.pest-matrix-card {
+  position: relative;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+  border: 1px solid var(--border-color);
+  background-color: var(--card-bg);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  height: 100%;
+}
+
+.pest-matrix-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px rgba(16, 185, 129, 0.18);
+  border-color: var(--card-hover-border);
+}
+
+.pest-matrix-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  min-height: 420px;
+  border-radius: var(--radius-lg);
+}
+
+.pest-badge-float {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  background: rgba(15, 23, 42, 0.85);
+  backdrop-filter: blur(8px);
+  color: #FFFFFF;
+  padding: 8px 16px;
+  border-radius: var(--radius-full);
+  font-size: 0.85rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid rgba(16, 185, 129, 0.4);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  z-index: 2;
+}
+
+.pest-badge-float .pulse-dot {
+  width: 8px;
+  height: 8px;
+  background-color: var(--primary);
+  border-radius: 50%;
+  box-shadow: 0 0 8px var(--primary);
+  animation: pulse-glow 2s infinite;
+}
+
+@keyframes pulse-glow {
+  0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.7); }
+  70% { transform: scale(1.1); box-shadow: 0 0 0 8px rgba(16, 185, 129, 0); }
+  100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(16, 185, 129, 0); }
+}
+
+.pest-matrix-badge-bottom {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  background: rgba(255, 255, 255, 0.95);
+  color: var(--text-dark);
+  padding: 12px 20px;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-md);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border-left: 4px solid var(--primary);
+  z-index: 2;
+}
+
+[data-theme="dark"] .pest-matrix-badge-bottom {
+  background: rgba(10, 10, 10, 0.95) !important;
+  color: #FFFFFF !important;
+  border-color: var(--border-dark);
+  border-left: 4px solid var(--primary);
+}
+
+.pest-vector-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  margin: 24px 0;
+}
+
+@media (max-width: 640px) {
+  .pest-vector-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.pest-vector-item {
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  padding: 16px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  transition: all 0.3s ease;
+}
+
+.pest-vector-item:hover {
+  border-color: var(--primary);
+  background: var(--primary-light);
+  transform: translateY(-2px);
+}
+
+.vector-icon-badge {
+  width: 44px;
+  height: 44px;
+  min-width: 44px;
+  border-radius: 10px;
+  background: rgba(16, 185, 129, 0.15);
+  color: var(--primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+}
+
+[data-theme="dark"] .vector-icon-badge {
+  background: rgba(16, 185, 129, 0.25) !important;
+  color: #10B981 !important;
+  border: 1px solid rgba(16, 185, 129, 0.4);
+}
+
+.pest-stats-strip {
+  display: flex;
+  gap: 20px;
+  padding: 16px 20px;
+  background: var(--primary-light);
+  border-radius: var(--radius-md);
+  border: 1px dashed rgba(16, 185, 129, 0.4);
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+
+.pest-stat-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text-color);
 }

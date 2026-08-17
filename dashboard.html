@@ -219,9 +219,9 @@
             <p style="margin-bottom: 0;">Access EPA chemical usage notes, inspection records, and official certificates for all past visits.</p>
           </div>
 
-          <div style="display: flex; gap: 12px;">
-            <input type="text" id="history-search" class="form-control" placeholder="Search by pest, tech, date..." style="width: 220px;">
-            <select id="history-status-filter" class="form-control" style="width: 160px;">
+          <div class="history-filter-container" style="display: flex; gap: 12px; flex-wrap: wrap;">
+            <input type="text" id="history-search" class="form-control" placeholder="Search by pest, tech, date..." style="flex: 1; min-width: 180px;">
+            <select id="history-status-filter" class="form-control" style="flex: 1; min-width: 140px;">
               <option value="all">All Statuses</option>
               <option value="completed">Completed</option>
               <option value="scheduled">Scheduled</option>
