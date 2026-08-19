@@ -338,7 +338,7 @@ p {
   left: 0;
   width: 100%;
   z-index: 1000;
-  padding: 18px 0;
+  padding: 10px 0;
   background: var(--navbar-bg);
   backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--border-color);
@@ -761,7 +761,7 @@ p {
 .dashboard-wrapper {
   display: flex;
   min-height: 100vh;
-  padding-top: 76px;
+  padding-top: 56px;
   background-color: var(--bg-color);
 }
 
@@ -779,7 +779,7 @@ p {
   justify-content: space-between;
   transition: all 0.3s ease;
   position: fixed;
-  top: 76px;
+  top: 56px;
   bottom: 0;
   left: 0;
   z-index: 100;
@@ -818,7 +818,7 @@ p {
   min-width: 0;
   margin-left: 280px;
   padding: 32px;
-  min-height: calc(100vh - 76px);
+  min-height: calc(100vh - 56px);
 }
 
 .dashboard-section {
@@ -1145,15 +1145,20 @@ form .grid-2 .form-group {
   .hero-action-buttons {
     display: flex;
     justify-content: center;
+    align-items: center;
     width: 100%;
-    max-width: 480px;
+    max-width: 100%;
     margin: 0 auto;
-    gap: 14px;
+    gap: 10px;
+    flex-wrap: wrap;
   }
 
   .hero-action-buttons .btn {
-    flex: 1 1 200px;
-    min-width: 220px;
+    padding: 8px 16px !important;
+    font-size: 0.85rem !important;
+    width: auto !important;
+    min-width: auto !important;
+    flex: 0 1 auto !important;
     justify-content: center;
     text-align: center;
     box-sizing: border-box;
@@ -1190,6 +1195,22 @@ form .grid-2 .form-group {
     width: calc(50% - 16px);
   }
   
+  .pricing-card.popular {
+    margin-top: 16px !important;
+    overflow: visible !important;
+  }
+
+  .popular-badge {
+    position: absolute;
+    top: 14px;
+    right: 14px;
+    z-index: 2;
+  }
+
+  .pricing-card.popular h3 {
+    padding-right: 110px;
+  }
+
   .dashboard-sidebar {
     transform: translateX(-100%);
     top: 0;
@@ -1208,7 +1229,7 @@ form .grid-2 .form-group {
 
   .sidebar-toggle {
     display: inline-flex;
-    margin-bottom: 20px;
+    margin-bottom: 0;
   }
 }
 
@@ -1243,15 +1264,23 @@ form .grid-2 .form-group {
   }
 
   .hero-action-buttons {
-    flex-direction: column;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
     width: 100%;
-    max-width: 380px;
+    max-width: 100%;
     margin: 0 auto;
+    gap: 10px;
+    flex-wrap: wrap;
   }
 
   .hero-action-buttons .btn {
-    width: 100%;
-    min-width: 100%;
+    padding: 8px 16px !important;
+    font-size: 0.85rem !important;
+    width: auto !important;
+    min-width: auto !important;
+    flex: 0 1 auto !important;
     justify-content: center;
     text-align: center;
     box-sizing: border-box;
@@ -1274,7 +1303,7 @@ form .grid-2 .form-group {
 
   .dashboard-section .card {
     padding: 16px !important;
-    overflow: hidden;
+    overflow: visible !important;
   }
 
   .calendar-grid {
