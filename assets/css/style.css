@@ -1147,6 +1147,34 @@ form .grid-2 .form-group {
   display: flex;
   gap: 14px;
   flex-wrap: wrap;
+  align-items: center;
+}
+
+.social-buttons-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  width: 100%;
+}
+
+.social-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  padding: 10px 12px;
+  font-size: 0.88rem;
+  white-space: nowrap;
+  box-sizing: border-box;
+}
+
+.about-cta-buttons {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  flex-wrap: wrap;
+  align-items: center;
 }
 
 /* 17. Responsive Design */
@@ -1296,25 +1324,54 @@ form .grid-2 .form-group {
 
   .hero-action-buttons {
     display: flex;
-    flex-direction: row;
-    justify-content: center;
-    align-items: center;
+    flex-direction: column;
+    align-items: stretch;
     width: 100%;
-    max-width: 100%;
+    max-width: 320px;
     margin: 0 auto;
-    gap: 10px;
-    flex-wrap: wrap;
+    gap: 12px;
   }
 
   .hero-action-buttons .btn {
-    padding: 8px 16px !important;
-    font-size: 0.85rem !important;
-    width: auto !important;
-    min-width: auto !important;
-    flex: 0 1 auto !important;
+    width: 100% !important;
+    min-width: 100% !important;
+    flex: 1 1 100% !important;
+    padding: 12px 20px !important;
+    font-size: 0.95rem !important;
     justify-content: center;
     text-align: center;
     box-sizing: border-box;
+    display: flex;
+  }
+
+  .about-cta-box {
+    border-left: none !important;
+    border-top: 1px solid var(--border-color) !important;
+    padding-left: 0 !important;
+    padding-top: 24px !important;
+    margin-top: 16px !important;
+  }
+
+  .about-cta-buttons {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+    max-width: 320px;
+    margin: 0 auto;
+    gap: 12px;
+  }
+
+  .about-cta-buttons .btn {
+    width: 100% !important;
+    min-width: 100% !important;
+    flex: 1 1 100% !important;
+    padding: 12px 20px !important;
+    font-size: 0.95rem !important;
+    justify-content: center;
+    text-align: center;
+    box-sizing: border-box;
+    display: flex;
   }
 
   .plan-toggle-container {
@@ -1325,6 +1382,17 @@ form .grid-2 .form-group {
 
   .plan-toggle-btn {
     width: 100%;
+  }
+
+  .social-buttons-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+  }
+
+  .social-btn {
+    padding: 10px 4px !important;
+    font-size: 0.82rem !important;
+    gap: 5px !important;
   }
 
   /* Portal Mobile Overlap & Overflow Fixes */
@@ -1391,6 +1459,18 @@ form .grid-2 .form-group {
     font-size: 0.85rem !important;
   }
 }
+
+@media (max-width: 400px) {
+  .social-buttons-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 6px;
+  }
+
+  .social-btn {
+    padding: 10px 2px !important;
+    font-size: 0.78rem !important;
+    gap: 4px !important;
+  }
 }
 
 /* RTL Support */
