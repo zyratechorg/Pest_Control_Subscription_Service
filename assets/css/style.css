@@ -833,6 +833,24 @@ p {
   display: none;
 }
 
+.sidebar-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: var(--overlay-bg);
+  z-index: 1004;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.3s ease;
+}
+
+.sidebar-overlay.open {
+  opacity: 1;
+  visibility: visible;
+}
+
 /* 11. Treatment History & Tables */
 .table-responsive {
   width: 100%;
@@ -1211,11 +1229,29 @@ form .grid-2 .form-group {
     padding-right: 110px;
   }
 
+  .dashboard-desktop-toggles {
+    display: none !important;
+  }
+
+  .sidebar-toggle {
+    display: inline-flex !important;
+    margin-bottom: 0;
+  }
+
+  .sidebar-close {
+    display: block !important;
+  }
+
+  .sidebar-toggles {
+    display: flex !important;
+  }
+
   .dashboard-sidebar {
     transform: translateX(-100%);
     top: 0;
     z-index: 1005;
     height: 100vh;
+    box-shadow: 5px 0 25px rgba(0, 0, 0, 0.2);
   }
   
   .dashboard-sidebar.open {
@@ -1225,11 +1261,6 @@ form .grid-2 .form-group {
   .dashboard-content {
     margin-left: 0;
     padding: 40px 20px 20px 20px;
-  }
-
-  .sidebar-toggle {
-    display: inline-flex;
-    margin-bottom: 0;
   }
 }
 

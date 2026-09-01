@@ -15,19 +15,24 @@
 
 <body>
 
+  <!-- Sidebar Backdrop Overlay (Mobile) -->
+  <div class="sidebar-overlay"></div>
+
   <!-- Main Top Navbar for Dashboard -->
   <nav class="navbar" style="position: fixed; top: 0; left: 0; width: 100%; z-index: 1000;">
-    <div class="container" style="display: flex; align-items: center; justify-content: space-between;">
-      <div style="display: flex; align-items: center; gap: 16px;">
-        <button class="btn-icon sidebar-toggle" aria-label="Toggle Sidebar"><i class="fa-solid fa-bars"></i></button>
-        <a href="index.html" class="logo">
-          <img src="assets/images/logo.svg" alt="PestGuard 360 Logo">
-        </a>
-      </div>
+    <div style="display: flex; align-items: center; justify-content: space-between; width: 100%; padding: 0 24px;">
+      <!-- Brand Logo on Left -->
+      <a href="index.html" class="logo">
+        <img src="assets/images/logo.svg" alt="PestGuard 360 Logo">
+      </a>
 
-      <div style="display: flex; align-items: center; gap: 16px;">
-        <button class="btn-icon rtl-toggle" aria-label="Toggle RTL" title="Toggle RTL"><i class="fa-solid fa-right-left"></i></button>
-        <button class="btn-icon theme-toggle" aria-label="Toggle dark mode" title="Toggle Theme"><i class="fa-solid fa-moon"></i></button>
+      <!-- Right Action Items: Desktop Toggles vs Mobile Hamburger -->
+      <div style="display: flex; align-items: center; gap: 12px;">
+        <div class="dashboard-desktop-toggles" style="display: flex; align-items: center; gap: 12px;">
+          <button class="btn-icon rtl-toggle" aria-label="Toggle RTL" title="Toggle RTL"><i class="fa-solid fa-right-left"></i></button>
+          <button class="btn-icon theme-toggle" aria-label="Toggle dark mode" title="Toggle Theme"><i class="fa-solid fa-moon"></i></button>
+        </div>
+        <button class="btn-icon sidebar-toggle" aria-label="Toggle Sidebar"><i class="fa-solid fa-bars"></i></button>
       </div>
     </div>
   </nav>
@@ -38,12 +43,15 @@
     <!-- Sidebar Navigation -->
     <aside class="dashboard-sidebar">
       <div>
-        <div style="padding-bottom: 20px; border-bottom: 1px solid var(--border-color); margin-bottom: 20px; display: flex; align-items: center; gap: 12px;">
-          <img src="assets/images/Testimonials.jpg" alt="Subscriber Profile" style="width: 48px; height: 48px; border-radius: 50%; object-fit: cover;">
-          <div>
-            <h4 style="margin-bottom: 2px; font-size: 0.95rem;">David Miller</h4>
-            <p style="margin-bottom: 0; font-size: 0.8rem; color: var(--text-muted);">Subscriber ID #84920</p>
+        <div style="display: flex; align-items: center; justify-content: space-between; padding-bottom: 20px; border-bottom: 1px solid var(--border-color); margin-bottom: 20px;">
+          <div style="display: flex; align-items: center; gap: 12px;">
+            <img src="assets/images/Testimonials.jpg" alt="Subscriber Profile" style="width: 48px; height: 48px; border-radius: 50%; object-fit: cover;">
+            <div>
+              <h4 style="margin-bottom: 2px; font-size: 0.95rem;">David Miller</h4>
+              <p style="margin-bottom: 0; font-size: 0.8rem; color: var(--text-muted);">Subscriber ID #84920</p>
+            </div>
           </div>
+          <button class="sidebar-close" aria-label="Close sidebar" style="display: none; background: none; border: none; font-size: 1.5rem; color: var(--text-color); cursor: pointer; line-height: 1;">&times;</button>
         </div>
 
         <div class="sidebar-menu">
@@ -65,7 +73,12 @@
         </div>
       </div>
 
-      <div style="padding-top: 20px; border-top: 1px solid var(--border-color);">
+      <div style="padding-top: 20px; border-top: 1px solid var(--border-color); display: flex; flex-direction: column; gap: 14px;">
+        <!-- Mobile Sidebar Toggles (Theme & RTL for Mobile/Tablet) -->
+        <div class="sidebar-toggles" style="display: none; align-items: center; justify-content: space-around; padding-bottom: 8px;">
+          <button class="btn-icon rtl-toggle" aria-label="Toggle RTL" title="Toggle RTL"><i class="fa-solid fa-right-left"></i></button>
+          <button class="btn-icon theme-toggle" aria-label="Toggle dark mode" title="Toggle Theme"><i class="fa-solid fa-moon"></i></button>
+        </div>
         <a href="index.html" class="btn btn-outline" style="width: 100%; justify-content: center;">
           <i class="fa-solid fa-right-from-bracket"></i> Exit Portal
         </a>

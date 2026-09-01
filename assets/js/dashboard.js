@@ -15,6 +15,26 @@ document.addEventListener('DOMContentLoaded', () => {
 const initSidebarNav = () => {
   const links = document.querySelectorAll('.sidebar-link[data-target]');
   const sections = document.querySelectorAll('.dashboard-section');
+  const toggleBtn = document.querySelector('.sidebar-toggle');
+  const closeBtn = document.querySelector('.sidebar-close');
+  const sidebar = document.querySelector('.dashboard-sidebar');
+  const overlay = document.querySelector('.sidebar-overlay');
+
+  const openSidebar = () => {
+    if (sidebar) sidebar.classList.add('open');
+    if (overlay) overlay.classList.add('open');
+    document.body.style.overflow = 'hidden';
+  };
+
+  const closeSidebar = () => {
+    if (sidebar) sidebar.classList.remove('open');
+    if (overlay) overlay.classList.remove('open');
+    document.body.style.overflow = '';
+  };
+
+  if (toggleBtn) toggleBtn.addEventListener('click', openSidebar);
+  if (closeBtn) closeBtn.addEventListener('click', closeSidebar);
+  if (overlay) overlay.addEventListener('click', closeSidebar);
 
   links.forEach(link => {
     link.addEventListener('click', (e) => {
@@ -33,19 +53,10 @@ const initSidebarNav = () => {
       });
       
       if (window.innerWidth <= 1024) {
-        const sidebar = document.querySelector('.dashboard-sidebar');
-        if (sidebar) sidebar.classList.remove('open');
+        closeSidebar();
       }
     });
   });
-  
-  const toggleBtn = document.querySelector('.sidebar-toggle');
-  const sidebar = document.querySelector('.dashboard-sidebar');
-  if (toggleBtn && sidebar) {
-    toggleBtn.addEventListener('click', () => {
-      sidebar.classList.toggle('open');
-    });
-  }
 };
 
 /* 2. Interactive Calendar Scheduler */
